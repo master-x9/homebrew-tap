@@ -8,7 +8,7 @@ cask "bezlo" do
   homepage "https://trybezlo.vercel.app/"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Bezlo.app"
 
