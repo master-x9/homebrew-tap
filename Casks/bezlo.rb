@@ -1,6 +1,6 @@
 cask "bezlo" do
-  version "1.0,31"
-  sha256 "6fc40d361ec0775f79a817d2ff1d513a298594ac11ede0e10f8a4e1dc04ee763"
+  version "1.0,32"
+  sha256 "d8ddbfbeecb5c1037864fd5c85c0cba137e14f0780c61d56465d3bb19d34418a"
 
   url "https://trybezlo.vercel.app/api/download?build=#{version.csv.second}"
   name "Bezlo"
