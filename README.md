@@ -1,4 +1,16 @@
-# Bezlo for Homebrew
+# Homebrew tap
+
+## Verse
+
+Install [Verse](https://getverseapp.vercel.app/) on an Apple silicon Mac running macOS 12 Monterey or later.
+
+```sh
+brew install --cask master-x9/tap/verse
+```
+
+To update, run `brew upgrade --cask master-x9/tap/verse`. To remove the app, run `brew uninstall --cask master-x9/tap/verse`.
+
+## Bezlo
 
 Install [Bezlo](https://trybezlo.vercel.app/) on an Apple silicon Mac running macOS 14 Sonoma or later.
 
