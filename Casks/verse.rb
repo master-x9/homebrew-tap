@@ -1,6 +1,6 @@
 cask "verse" do
-  version "0.2.4"
-  sha256 "08bedab597e15f2c4aac484f675f9350dde29192e811dad39fea43b1d38dff2b"
+  version "0.2.5"
+  sha256 "9487c96f4431e2ea2f1ffa136f084a0e9c844a8cd636f3554da4d21daf41cfdf"
 
   url "https://github.com/master-x9/getverse/releases/download/v#{version}/Verse.dmg"
   name "Verse"
